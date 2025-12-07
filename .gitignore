@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# secrets folder for runtime-only secrets (not committed)
+/secrets
+
 # vercel
 .vercel
 
